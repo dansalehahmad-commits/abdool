@@ -1,0 +1,65 @@
+ .form1 {
+    border: 2px solid;
+    text-align: center;
+    border-radius: 10px;
+    background: whitesmoke;
+    box-shadow: 0px 10px 45px rgb(0,0,0,2);
+  }
+.form2 {
+  border:2px solid;
+  text-align: center;
+  border-radius: 20px;
+  background: white;
+  position: relative;
+  height: 150px;
+}
+    input {
+      position: relative;
+      height: 35px;
+      width: 300px;
+      margin: 17px
+      border-radius: 20px;
+    }
+    h2 {
+      text-align: center;
+    }
+    p {
+      text-align: center;
+    }
+    button {
+      margin-bottom: 20px;
+      position: relative;
+      width: 290px;
+      height: 30px;
+      border-radius: 5px;
+      background:#AB3E7E;
+      top: -27px;
+    }
+    .form3 {
+      background: blue;
+      color: white;
+    }
+    .form4{
+      background: deeppink;
+      color: white;
+    }
+    .form5 {
+      background: black;
+      color: white;
+      
+    }
+    .form6 {
+      position: relative;
+      width: 80px;
+      float: left;
+      margin-left: 30px;
+      background: whitesmoke;
+  
+    }
+    body {
+      background: powderblue;
+    }
+    label {
+      float: left.-
+      margin-left: 26px;
+    }
